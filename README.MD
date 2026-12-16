@@ -16,8 +16,6 @@ My work spans machine learning, full-stack engineering, and distributed systems.
 
 - **Echo — Voice AI observability.** Benchmarks voice agents against real-world conversations to identify resolution failures, routing errors, and performance regressions. Built evaluation workflows that compare prompts and models before deployment.
 
-- **Mellow — Personalized health technology.** Translates nutritional needs and changing routines into personalized meal plans and grocery lists. Built with React Native and Firebase, with Apple Health and Calendar integrations.
-
 ## More public code
 
 - **[Needle](https://github.com/amishaguptaberk/needle-dl-framework):** Deep learning framework built from scratch with reverse-mode autodiff, neural network modules, optimizers, and a training loop.
