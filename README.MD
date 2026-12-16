@@ -12,6 +12,8 @@ My work spans machine learning, full-stack engineering, and distributed systems.
 
 - **Echo:** A conversation observability and evaluation platform that benchmarks voice AI agents against real-world calls. Tracks resolution quality, accuracy, and routing failures across model and prompt versions. Built regression testing workflows to catch performance drops before deployment.
 
+- **AgentGuard:** A simulation and evaluation lab for AI agents. Stress-tests agents against broken APIs, conflicting instructions, and unauthorized actions before they go live. Replays every decision and benchmarks safety, reliability, and recovery across model and prompt versions.
+
 - **Mellow:** Health-focused iOS app that helps people translate their nutritional needs and health goals into practical, sustainable eating routines. Generates personalized weekly meal plans, adapts to changing schedules and preferences, and consolidates ingredients into actionable grocery lists. Designed to evolve toward health-aware nutrition planning using Apple Health data and condition-specific dietary needs. Built with React Native, Firebase, and planned Apple Health and Calendar integrations.
 
 ## More public code
