@@ -6,17 +6,17 @@ My work spans machine learning, full-stack engineering, and distributed systems.
 
 ## Selected work
 
-- **Cognova:** An AI-powered operations platform that helps restaurants capture more revenue and reduce manual work. Automates phone orders, inventory tracking, reservations, and payments across 9+ integrated providers. Built real-time voice workflows with Deepgram, ElevenLabs, and POS integrations
+- **Cognova — Real-time AI operations.** Helps restaurants capture more revenue and reduce manual work. Automates phone orders, inventory tracking, reservations, and payments across 9+ providers. Built real-time voice workflows with Deepgram, ElevenLabs, and POS integrations.
 
-- **Surface Hub:** Helps B2B companies struggling to turn online visibility into qualified leads. Combines LinkedIn engagement tracking, AI search visibility analytics, and personalized content recommendations to help sales and marketing teams identify prospects and prioritize outreach. Built with Next.js, PostgreSQL, Claude API, and background workers.
+- **Surface Hub — AI-driven growth.** Helps B2B companies turn online visibility into qualified leads. Combines LinkedIn engagement tracking, AI search analytics, and personalized content recommendations to prioritize prospects and outreach. Built with Next.js, PostgreSQL, Claude, and background workers.
 
-- **Clearline:** A procurement intelligence platform for reviewing exceptions across supply chain and ERP workflows. Matches invoices, purchase orders, and goods receipts to identify discrepancies and prioritize cases for finance teams. Built document extraction and ranking pipelines with evidence-backed review and benchmarked model performance.
+- **Clearline — Procurement intelligence.** Matches invoices, purchase orders, and goods receipts to surface discrepancies across supply chain workflows. Built document extraction and exception-ranking pipelines with evidence-backed review and benchmarked model performance.
 
-- **AgentGuard:** A simulation and evaluation lab for AI agents. Stress-tests agents against broken APIs, conflicting instructions, and unauthorized actions before they go live. Replays every decision and benchmarks safety, reliability, and recovery across model and prompt versions.
+- **AgentGuard — Agent simulation and security.** Stress-tests AI agents against broken APIs, conflicting instructions, and unauthorized actions. Replays decisions in sandboxed environments and benchmarks safety and recovery across model and prompt versions.
 
-- **Echo:** A conversation observability and evaluation platform that benchmarks voice AI agents against real-world calls. Tracks resolution quality, accuracy, and routing failures across model and prompt versions. Built regression testing workflows to catch performance drops before deployment.
+- **Echo — Voice AI observability.** Benchmarks voice agents against real-world conversations to identify resolution failures, routing errors, and performance regressions. Built evaluation workflows that compare prompts and models before deployment.
 
-- **Mellow:** Health-focused iOS app that helps people translate their nutritional needs and health goals into practical, sustainable eating routines. Generates personalized weekly meal plans, adapts to changing schedules and preferences, and consolidates ingredients into actionable grocery lists. Designed to evolve toward health-aware nutrition planning using Apple Health data and condition-specific dietary needs. Built with React Native, Firebase, and planned Apple Health and Calendar integrations.
+- **Mellow — Personalized health technology.** Translates nutritional needs and changing routines into personalized meal plans and grocery lists. Built with React Native and Firebase, with planned Apple Health and Calendar integrations.
 
 ## More public code
 
