@@ -10,7 +10,7 @@ Currently building AI infrastructure at an early-stage startup. I work across th
 
 - **Echo:** Caller-intelligence and evaluation platform that turns production conversations into structured QA signals and uses golden-set regression testing to optimize prompts, models, and scoring logic before deployment. Built around diarized transcription, PII-safe processing, dimension-level QA, versioned evaluation runs, PostgreSQL, and Redis to trace how pipeline changes affect call quality, routing, and failure modes.
 
-- **Surface Hub:** An AI-powered growth platform that helps B2B teams discover high-intent prospects, monitor LinkedIn engagement, and identify opportunities to improve brand visibility in AI search. Generates personalized content recommendations to support outreach and customer acquisition. Built with Next.js, PostgreSQL, Claude API, and asynchronous background workers.
+- **Surface Hub:** Helps B2B companies struggling to turn online visibility into qualified leads. Combines LinkedIn engagement tracking, AI search visibility analytics, and personalized content recommendations to help sales and marketing teams identify prospects and prioritize outreach. Built with Next.js, PostgreSQL, Claude API, and background workers.
 
 - **Mellow:** Health-focused iOS app that helps people translate their nutritional needs and health goals into practical, sustainable eating routines. Generates personalized weekly meal plans, adapts to changing schedules and preferences, and consolidates ingredients into actionable grocery lists. Designed to evolve toward health-aware nutrition planning using Apple Health data and condition-specific dietary needs. Built with React Native, Firebase, and planned Apple Health and Calendar integrations.
 
