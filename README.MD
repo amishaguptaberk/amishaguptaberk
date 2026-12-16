@@ -1,8 +1,8 @@
 # Amisha Gupta
 
-I build AI products that solve real operational problems, from voice agents that process transactions in real time to evaluation platforms that measure how reliably those agents perform.
+I build AI systems that move from models to real-world workflows, spanning real-time voice, enterprise automation, and agent evaluation.
 
-My work spans machine learning, full-stack engineering, and distributed systems. I’m currently building AI infrastructure at an early-stage startup, developing products end to end from model integration and backend services to customer-facing interfaces.
+My work combines machine learning, distributed systems, and full-stack engineering, from model development and evaluation to backend infrastructure and product interfaces.
 
 ## Selected work
 
@@ -16,7 +16,7 @@ My work spans machine learning, full-stack engineering, and distributed systems.
 
 - **Echo — Voice AI observability.** Benchmarks voice agents against real-world conversations to identify resolution failures, routing errors, and performance regressions. Built evaluation workflows that compare prompts and models before deployment.
 
-## More public code
+## ML from scratch
 
 - **[Needle](https://github.com/amishaguptaberk/needle-dl-framework):** Deep learning framework built from scratch with reverse-mode autodiff, neural network modules, optimizers, and a training loop.
 - **[Transformer NMT](https://github.com/amishaguptaberk/transformer-nmt):** PyTorch encoder-decoder Transformer for English-to-German and English-to-French translation.
