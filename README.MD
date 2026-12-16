@@ -10,9 +10,11 @@ My work spans machine learning, full-stack engineering, and distributed systems.
 
 - **Surface Hub:** Helps B2B companies struggling to turn online visibility into qualified leads. Combines LinkedIn engagement tracking, AI search visibility analytics, and personalized content recommendations to help sales and marketing teams identify prospects and prioritize outreach. Built with Next.js, PostgreSQL, Claude API, and background workers.
 
-- **Echo:** A conversation observability and evaluation platform that benchmarks voice AI agents against real-world calls. Tracks resolution quality, accuracy, and routing failures across model and prompt versions. Built regression testing workflows to catch performance drops before deployment.
+- **Clearline:** A procurement intelligence platform for reviewing exceptions across supply chain and ERP workflows. Matches invoices, purchase orders, and goods receipts to identify discrepancies and prioritize cases for finance teams. Built document extraction and ranking pipelines with evidence-backed review and benchmarked model performance.
 
 - **AgentGuard:** A simulation and evaluation lab for AI agents. Stress-tests agents against broken APIs, conflicting instructions, and unauthorized actions before they go live. Replays every decision and benchmarks safety, reliability, and recovery across model and prompt versions.
+
+- **Echo:** A conversation observability and evaluation platform that benchmarks voice AI agents against real-world calls. Tracks resolution quality, accuracy, and routing failures across model and prompt versions. Built regression testing workflows to catch performance drops before deployment.
 
 - **Mellow:** Health-focused iOS app that helps people translate their nutritional needs and health goals into practical, sustainable eating routines. Generates personalized weekly meal plans, adapts to changing schedules and preferences, and consolidates ingredients into actionable grocery lists. Designed to evolve toward health-aware nutrition planning using Apple Health data and condition-specific dietary needs. Built with React Native, Firebase, and planned Apple Health and Calendar integrations.
 
