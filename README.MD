@@ -12,7 +12,7 @@ My work combines machine learning, distributed systems, and full-stack engineeri
 
 - **Clearline — Procurement intelligence.** Streamlines procure-to-pay exception review across ERP workflows. Uses three-way matching to reconcile invoices, purchase orders, and goods receipts. Built multimodal document extraction, evidence-backed review, and learning-to-rank pipelines benchmarked against policy baselines.
 
-- **AgentGuard — Agent simulation and security.** Stress-tests AI agents against broken APIs, conflicting instructions, and unauthorized actions. Replays decisions in sandboxed environments and benchmarks safety and recovery across model and prompt versions.
+- **AgentGuard — Agent simulation and security.** A sandboxed evaluation platform that builds test environments around each agent’s actual tools, permissions, and workflows. Includes scenario simulation, decision tracing, and versioned benchmarks for safety and recovery.
 
 - **Echo — Voice AI observability.** Benchmarks voice agents against real-world conversations to identify resolution failures, routing errors, and performance regressions. Built evaluation workflows that compare prompts and models before deployment.
 
