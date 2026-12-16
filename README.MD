@@ -1,8 +1,8 @@
 # Amisha Gupta
 
-I build AI products and the systems behind them. My work spans voice AI, tools for evaluating agents, and applications with payments and real-time workflows.
+I build AI products that solve real operational problems, from voice agents that process transactions in real time to evaluation platforms that measure how reliably those agents perform.
 
-Currently building AI infrastructure at an early-stage startup. I work across the frontend and backend, from the interface to the APIs and integrations.
+My work spans machine learning, full-stack engineering, and distributed systems. I’m currently building AI infrastructure at an early-stage startup, developing products end to end from model integration and backend services to customer-facing interfaces.
 
 ## Selected work
 
