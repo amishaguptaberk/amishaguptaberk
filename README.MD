@@ -8,9 +8,9 @@ My work spans machine learning, full-stack engineering, and distributed systems.
 
 - **Cognova — Real-time AI operations.** Helps restaurants capture more revenue and reduce manual work. Automates phone orders, inventory tracking, reservations, and payments across 9+ providers. Built real-time voice workflows with Deepgram, ElevenLabs, and POS integrations.
 
-- **Surface Hub — AI-driven growth.** Helps B2B companies turn online visibility into qualified leads. Combines LinkedIn engagement tracking, AI search analytics, and personalized content recommendations to prioritize prospects and outreach. Built with Next.js, PostgreSQL, Claude, and background workers.
+- **Surface Hub — AI-driven growth.** Helps B2B companies convert inbound interest into qualified sales pipeline. Combines LinkedIn engagement tracking, AI search visibility analytics, and personalized content recommendations to identify high-intent prospects and prioritize outreach. Built with Next.js, PostgreSQL, Claude, and background workers.
 
-- **Clearline — Procurement intelligence.** Matches invoices, purchase orders, and goods receipts to surface discrepancies across supply chain workflows. Built document extraction and exception-ranking pipelines with evidence-backed review and benchmarked model performance.
+- **Clearline — Procurement intelligence.** Streamlines procure-to-pay exception review across ERP workflows. Uses three-way matching to reconcile invoices, purchase orders, and goods receipts. Built multimodal document extraction, evidence-backed review, and learning-to-rank pipelines benchmarked against policy baselines.
 
 - **AgentGuard — Agent simulation and security.** Stress-tests AI agents against broken APIs, conflicting instructions, and unauthorized actions. Replays decisions in sandboxed environments and benchmarks safety and recovery across model and prompt versions.
 
