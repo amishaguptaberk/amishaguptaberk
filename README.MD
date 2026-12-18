@@ -1,6 +1,6 @@
 # Amisha Gupta
 
-I build AI systems that move from models to real-world workflows, spanning real-time voice, enterprise automation, and agent evaluation.
+I build AI products that solve real operational problems, from voice agents that process transactions in real time to evaluation platforms that measure how reliably those agents perform.
 
 My work combines machine learning, distributed systems, and full-stack engineering, from model development and evaluation to backend infrastructure and product interfaces.
 
